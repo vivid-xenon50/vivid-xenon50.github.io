@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙门直播大咪直播间_龙门直播大咪频道_大咪直播互动节目</title>
+<meta name="description" content="龙门直播大咪直播间是集赛事解说、才艺互动与观众连麦于一体的直播频道，提供节目预告、精彩回放、主播动态与粉丝互动服务，全天候陪伴每一位观众。">
+<meta name="keywords" content="龙门直播大咪直播间,龙门直播,大咪直播间,直播互动,赛事解说">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#12307f;
+  --brand-light:#e8eefc;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0ea;
+  --ink:#182133;
+  --ink-soft:#4a5570;
+  --line:#dbe2f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(25,45,110,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:.6em}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+p{color:var(--ink-soft)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{font-size:1rem}
+
+/* ---------- Header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f7bff);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(31,79,216,.35);
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand);outline:none}
+nav.main-nav a[aria-current="page"]{color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-weight:600;
+  border-radius:12px;padding:.62rem 1.15rem;font-size:.94rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid rgba(31,79,216,.45);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,79,216,.3)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--brand-light);color:var(--brand)}
+.btn-ghost:hover{background:#d9e4fb}
+.menu-toggle{display:none;background:var(--brand-light);border:none;border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--brand);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--brand)}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,106,61,.16),transparent 70%),
+    radial-gradient(820px 480px at 6% 0%,rgba(31,79,216,.14),transparent 70%),
+    linear-gradient(180deg,#ffffff,#eef3fe);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,7vw,5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:1rem}
+.hero h1 .hl{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);margin-bottom:1.4rem;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.live-badge{
+  position:absolute;top:14px;left:14px;
+  background:#e8362e;color:#fff;font-size:.78rem;font-weight:700;
+  padding:.28rem .7rem;border-radius:999px;display:flex;align-items:center;gap:.35rem;
+  box-shadow:0 4px 14px rgba(232,54,46,.4);
+}
+.live-badge i{width:7px;height:7px;border-radius:50%;background:#fff;display:block;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.now-card{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.85rem;max-width:230px;
+  border:1px solid var(--line);
+}
+.now-card strong{display:block;color:var(--brand-deep);font-size:.92rem}
+.now-card span{color:var(--ink-soft);font-size:.8rem}
+
+/* ---------- Cards / blocks ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d5f5}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem;font-weight:800;
+}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.94rem}
+
+/* program list */
+.program-list{display:grid;gap:.9rem}
+.program{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.program:hover{border-color:#b9cbf3;box-shadow:0 8px 22px rgba(25,45,110,.08)}
+.program time{font-weight:800;color:var(--brand);font-size:1.02rem}
+.program .p-title{font-weight:700;color:var(--ink)}
+.program .p-desc{font-size:.87rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#c2431f;font-weight:600;white-space:nowrap;
+}
+.tag.blue{background:var(--brand-light);color:var(--brand)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,79,216,.3)}
+.chip:focus-visible{outline:3px solid rgba(31,79,216,.4);outline-offset:2px}
+
+.replay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.replay-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.replay-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.replay-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.replay-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.replay-card .meta{display:flex;justify-content:space-between;font-size:.8rem;color:var(--ink-soft)}
+.replay-card h3{font-size:1.02rem}
+.replay-card p{font-size:.88rem;flex:1}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;
+  font-family:inherit;font-size:.84rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem .7rem;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2431f}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid rgba(31,79,216,.4);outline-offset:2px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:5/4}
+.checklist{list-style:none;display:grid;gap:.7rem;margin-top:1.2rem}
+.checklist li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.75rem;
+  display:grid;place-items:center;font-weight:800;margin-top:.2rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.4rem;color:var(--brand);line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.93rem}
+.faq-q:focus-visible{outline:3px solid rgba(31,79,216,.4);outline-offset:-3px}
+
+/* community */
+.community-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.community-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.community-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.community-card .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.community-card .avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#4f7bff,#1f4fd8);
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto;
+}
+.community-card .who b{font-size:.95rem;display:block;line-height:1.2}
+.community-card .who small{font-size:.76rem;color:var(--ink-soft)}
+.community-card p{font-size:.88rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#3f74ff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#dce6ff;font-size:.97rem;max-width:40em}
+.btn-warm{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,106,61,.42)}
+.btn-warm:hover{background:#f0562a;transform:translateY(-2px)}
+.btn-outline{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-outline:hover{background:rgba(255,255,255,.22)}
+
+/* Footer */
+footer.site-footer{background:#101a33;color:#c3cde4;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer p,footer li,footer a{font-size:.88rem;color:#a9b6d4}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;font-size:.82rem;color:#8593b3}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:70;width:46px;height:46px;border-radius:14px;
+  border:none;cursor:pointer;background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(31,79,216,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#101a33;color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:all .28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .replay-grid{grid-template-columns:repeat(2,1fr)}
+  .community-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(20,40,90,.12);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  .menu-toggle{display:flex}
+  .nav-actions .btn-primary{display:none}
+  .grid-3,.replay-grid,.community-grid{grid-template-columns:1fr}
+  .program{grid-template-columns:74px 1fr;gap:.75rem}
+  .program .tag{grid-column:2;justify-self:start}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="龙门直播大咪直播间首页">
+      <span class="dot" aria-hidden="true">咪</span>
+      龙门直播大咪直播间
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">频道介绍</a></li>
+        <li><a href="#schedule">节目单</a></li>
+        <li><a href="#replay">精彩回放</a></li>
+        <li><a href="#host">主播故事</a></li>
+        <li><a href="#community">观众社区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#cta">进入直播间</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">龙门直播 · 大咪直播间</span>
+        <h1 id="heroTitle">龙门直播大咪直播间：<span class="hl">把每一场直播</span>做成有温度的陪伴</h1>
+        <p class="lead">龙门直播大咪直播间专注于赛事解说、才艺互动与观众连麦，每晚固定时段开播，既有专业解读，也有轻松闲聊。从赛事分析到生活分享，大咪直播间用稳定的节奏与真诚的表达，让每一位进门的观众都能找到属于自己的位置。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#replay">观看精彩回放</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日节目单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 年</strong><span>持续开播</span></div>
+          <div><strong>1800+</strong><span>场次累计</span></div>
+          <div><strong>每晚 20:00</strong><span>固定开播</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <span class="live-badge"><i aria-hidden="true"></i>正在直播</span>
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="龙门直播大咪直播间主播在灯光明亮的演播室内进行赛事解说" width="900" height="675" loading="eager">
+        <figcaption class="now-card">
+          <strong>今日主推：区域联赛焦点战</strong>
+          <span>大咪直播间 · 20:00 开播 · 赛后连麦解析</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">频道介绍</span>
+        <h2 id="introTitle">一个以内容为核心的直播频道</h2>
+        <p>龙门直播大咪直播间不追求喧闹的流量，而是把精力放在节目结构与观众体验上。稳定的栏目、清晰的节奏、可回看的内容沉淀，是频道最看重的三件事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">解</div>
+          <h3>赛事解说</h3>
+          <p>从战术布置到关键回合复盘，大咪直播间用通俗语言拆解比赛，让新观众也能跟上节奏，老观众也能听到细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">聊</div>
+          <h3>深度闲聊</h3>
+          <p>赛后不急着关播，直播间会留出时间做交流。观众提问、观点碰撞、话题延展，构成频道的第二层内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">连</div>
+          <h3>观众连麦</h3>
+          <p>每周开放固定连麦名额，观众可以上台分享自己的看法与故事，直播间因此拥有了不同于单向播出的现场感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">档</div>
+          <h3>内容归档</h3>
+          <p>每场直播结束都会整理精华片段与文字要点，形成可检索的回放库，方便错过直播的观众补看。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">规</div>
+          <h3>社区秩序</h3>
+          <p>直播间设有明确的交流规范，重视友善表达与理性讨论，让不同水平的观众都能安心发言。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">伴</div>
+          <h3>长期陪伴</h3>
+          <p>大咪直播间更像一个固定的晚间约定。熟悉的开场、固定的收尾、持续更新的栏目，构成长期陪伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">节目单</span>
+        <h2 id="scheduleTitle">龙门直播大咪直播间今日与本周安排</h2>
+        <p>节目单以晚间黄金时段为主，遇重要赛事会调整开播时间，具体以直播间公告为准。以下为本周常规编排。</p>
+      </div>
+      <div class="filter-bar" id="dayFilter" role="group" aria-label="按日期筛选节目">
+        <button class="chip active" data-day="all" type="button">全部</button>
+        <button class="chip" data-day="mon" type="button">周一</button>
+        <button class="chip" data-day="wed" type="button">周三</button>
+        <button class="chip" data-day="fri" type="button">周五</button>
+        <button class="chip" data-day="sun" type="button">周日</button>
+      </div>
+      <div class="program-list" id="programList">
+        <div class="program" data-day="mon">
+          <time datetime="2026-12-07T20:00">20:00</time>
+          <div>
+            <div class="p-title">赛事前瞻：区域联赛第一轮</div>
+            <div class="p-desc">阵容变动梳理、对位关系拆解，赛前把关键看点讲清楚。</div>
+          </div>
+          <span class="tag">解说</span>
+        </div>
+        <div class="program" data-day="mon">
+          <time datetime="2026-12-07T22:00">22:00</time>
+          <div>
+            <div class="p-title">赛后复盘室</div>
+            <div class="p-desc">选取三个关键回合逐帧回看，聊聊战术选择与临场应变。</div>
+          </div>
+          <span class="tag blue">复盘</span>
+        </div>
+        <div class="program" data-day="wed">
+          <time datetime="2026-12-09T20:00">20:00</time>
+          <div>
+            <div class="p-title">观众连麦夜</div>
+            <div class="p-desc">开放连麦名额，观众上台聊比赛、聊生活，直播间变成交流现场。</div>
+          </div>
+          <span class="tag">连麦</span>
+        </div>
+        <div class="program" data-day="wed">
+          <time datetime="2026-12-09T22:30">22:30</time>
+          <div>
+            <div class="p-title">深夜闲谈</div>
+            <div class="p-desc">没有固定主题的自由聊聊，回应观众留言，收束一天的情绪。</div>
+          </div>
+          <span class="tag blue">闲聊</span>
+        </div>
+        <div class="program" data-day="fri">
+          <time datetime="2026-12-11T19:30">19:30</time>
+          <div>
+            <div class="p-title">焦点战直播解说</div>
+            <div class="p-desc">本周最受关注的一场对决，全程解说并开放弹幕互动。</div>
+          </div>
+          <span class="tag">解说</span>
+        </div>
+        <div class="program" data-day="sun">
+          <time datetime="2026-12-13T20:00">20:00</time>
+          <div>
+            <div class="p-title">一周精选回顾</div>
+            <div class="p-desc">把本周最值得回看的片段重新整理，配以要点讲解。</div>
+          </div>
+          <span class="tag blue">精选</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Replay -->
+  <section id="replay" aria-labelledby="replayTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精彩回放</span>
+        <h2 id="replayTitle">错过的场次，在这里补上</h2>
+        <p>回放库按主题归档，每个片段都配有简短说明。点赞与收藏会在本页即时反馈，方便你把想再看一遍的内容标记出来。</p>
+      </div>
+      <div class="filter-bar" id="replayFilter" role="group" aria-label="按类型筛选回放">
+        <button class="chip active" data-type="all" type="button">全部回放</button>
+        <button class="chip" data-type="match" type="button">赛事解说</button>
+        <button class="chip" data-type="talk" type="button">连麦闲聊</button>
+        <button class="chip" data-type="review" type="button">复盘讲解</button>
+      </div>
+      <div class="replay-grid" id="replayGrid">
+
+        <article class="replay-card" data-type="match">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="龙门直播大咪直播间焦点赛事解说回放画面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>赛事解说</span><span>时长 1:42:08</span></div>
+            <h3>焦点战全场解说：节奏是如何被改写的</h3>
+            <p>从开局试探到中段提速，逐段拆解双方的节奏变化，重点讲述第三次暂停后的调整思路。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>326</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="replay-card" data-type="talk">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=700&q=70" alt="大咪直播间观众连麦夜现场交流画面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>连麦闲聊</span><span>时长 58:24</span></div>
+            <h3>连麦夜第三期：普通观众的观赛视角</h3>
+            <p>三位观众上台分享自己的观赛习惯，聊到为什么喜欢看解说，也聊到深夜看直播的陪伴感。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>184</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="replay-card" data-type="review">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="大咪直播间复盘室逐回合讲解录像" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>复盘讲解</span><span>时长 46:15</span></div>
+            <h3>复盘室：三个回合看临场选择</h3>
+            <p>选取关键回合逐帧回看，说明当时可选的几种处理方式，以及最终选择带来的连锁影响。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>257</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="replay-card" data-type="match">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="龙门直播大咪直播间夜间解说画面与弹幕互动" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>赛事解说</span><span>时长 1:18:40</span></div>
+            <h3>夜间场解说：慢节奏比赛怎么讲</h3>
+            <p>面对节奏偏慢的对局，解说如何保持信息密度又不打扰观众，是大咪直播间常聊的话题。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>141</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="replay-card" data-type="talk">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="大咪直播间深夜闲谈栏目回放截图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>连麦闲聊</span><span>时长 39:52</span></div>
+            <h3>深夜闲谈：把留言一条条读完</h3>
+            <p>不开主题、不设提纲，把本周积攒的观众留言读完，再挑几条认真回应。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>209</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="replay-card" data-type="review">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="大咪直播间一周精选回顾节目封面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>复盘讲解</span><span>时长 52:30</span></div>
+            <h3>一周精选：五个值得重看的瞬间</h3>
+            <p>把一周内讨论度最高的片段重新整理，补充当时的解说背景与观众反馈。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <b>312</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p style="margin-top:1.4rem;font-size:.9rem" id="replayEmpty" hidden>当前筛选下暂无回放，切换其他类型看看。</p>
+    </div>
+  </section>
+
+  <!-- Host -->
+  <section id="host" aria-labelledby="hostTitle">
+    <div class="container about-grid">
+      <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=800&q=70" alt="龙门直播大咪直播间主播在演播室准备节目资料" width="800" height="640" loading="lazy">
+      <div>
+        <span class="eyebrow">主播故事</span>
+        <h2 id="hostTitle">大咪直播间是怎么长出来的</h2>
+        <p>最初只是一个临时的赛事解说频道。没有精致布景，也没有成熟脚本，只有一个人对着屏幕讲比赛。慢慢地，固定观众多了起来，留言里开始出现“今晚还播吗”这样的问题，频道才有了稳定的栏目安排。</p>
+        <p>龙门直播大咪直播间现在的节奏，来自长期试错：解说要讲得清楚但不喧宾夺主，闲聊要真诚但不敷衍，连麦要给观众留足空间。节目单之所以固定，是因为观众需要一个可以预期的晚间安排。</p>
+        <ul class="checklist">
+          <li>每场直播提前准备资料，赛前把阵容与看点整理成要点</li>
+          <li>回放剪辑保留原始解说语气，不做过度包装</li>
+          <li>连麦环节设主持人控场，保证每位观众都能把话说完</li>
+          <li>观众留言每周集中回应，重要建议进入栏目调整讨论</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观众社区</span>
+        <h2 id="communityTitle">直播间之外，观众也在说话</h2>
+        <p>大咪直播间的观众来自不同城市、不同职业，观赛水平和兴趣点也各不相同。以下内容整理自频道社区投稿，记录他们与直播间的日常。</p>
+      </div>
+      <div class="community-grid">
+        <article class="community-card">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林舟</b><small>看播两年</small></div>
+          </div>
+          <p>“最开始是为了看比赛结果，后来发现赛后复盘更有意思。大咪会讲清楚为什么这样处理，而不是只给结论。”</p>
+        </article>
+        <article class="community-card">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周小满</b><small>连麦常客</small></div>
+          </div>
+          <p>“第一次连麦很紧张，主持人一直在引导话题，没有让场面冷下来。这种被认真对待的感觉很难得。”</p>
+        </article>
+        <article class="community-card">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈一白</b><small>新观众</small></div>
+          </div>
+          <p>“我完全不懂战术，但听解说能跟得上。直播间不会因为你是新手就跳过解释，这点很友好。”</p>
+        </article>
+        <article class="community-card">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div><b>许闻</b><small>回放用户</small></div>
+          </div>
+          <p>“加班错过直播是常态，回放库帮了大忙。每个片段有说明，找想看的内容不用一格格拖进度条。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于龙门直播大咪直播间</h2>
+        <p>新观众最常问的几个问题，整理在这里。点击标题展开回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大咪直播间的固定开播时间是什么时候？<span aria-hidden="true"></span></button>
+          <div class="faq-a"><p>常规开播时间为每晚 20:00，周三连麦夜会延长到 23:00 左右。遇重要赛事会提前开播，具体安排会在节目单板块与直播间公告同步更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过直播还能看到内容吗？<span aria-hidden="true"></span></button>
+          <div class="faq-a"><p>可以。每场直播结束后会整理精华片段与完整回放，归档在精彩回放板块，并按赛事解说、连麦闲聊、复盘讲解分类，方便检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参加观众连麦？<span aria-hidden="true"></span></button>
+          <div class="faq-a"><p>连麦名额每周三开放，直播开始后在弹幕中按提示报名即可。主持人会根据话题匹配度安排顺序，未排上的观众顺延至下一期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播间对发言有什么要求？<span aria-hidden="true"></span></button>
+          <div class="faq-a"><p>倡导友善、理性的交流。请避免人身攻击、刷屏与无关广告，讨论比赛时尊重不同观点。违反规范的发言会被提醒或移除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿话题或建议吗？<span aria-hidden="true"></span></button>
+          <div class="faq-a"><p>欢迎。投稿入口在页面底部的联系方式中，栏目组会定期整理观众建议，并在节目调整时参考采纳情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">今晚八点，龙门直播大咪直播间见</h2>
+          <p>打开直播间，就能看到今日节目预告与实时弹幕。喜欢的内容可以点赞收藏，想再看一遍的片段也能随时回放。我们更希望这里是一个能长期停留的地方。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-warm" id="enterBtn" type="button">进入直播间</button>
+          <button class="btn btn-outline" id="shareBtn" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>龙门直播大咪直播间</h3>
+        <p>稳定开播的赛事解说与互动直播频道，关注内容质量与观众体验，用长期陪伴的方式做直播。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#intro">频道介绍</a></li>
+          <li><a href="#schedule">节目单</a></li>
+          <li><a href="#replay">精彩回放</a></li>
+          <li><a href="#host">主播故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul>
+          <li><a href="#community">观众社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">进入直播间</a></li>
+          <li><a href="#replay">回放检索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#cta">话题投稿</a></li>
+          <li><a href="#cta">合作咨询</a></li>
+          <li><a href="#faq">交流规范</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 龙门直播大咪直播间 · 内容仅供观看与交流</span>
+      <span>本站信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"龙门直播大咪直播间",
+  "url":"https://example.com/",
+  "description":"龙门直播大咪直播间，提供赛事解说、观众连麦、复盘讲解与精彩回放，每晚固定开播。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"龙门直播大咪直播间"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 节目单按日期筛选 */
+  var dayFilter = document.getElementById('dayFilter');
+  var programs = Array.prototype.slice.call(document.querySelectorAll('#programList .program'));
+  dayFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    dayFilter.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var day = btn.getAttribute('data-day');
+    programs.forEach(function(p){
+      var match = (day === 'all' || p.getAttribute('data-day') === day);
+      p.style.display = match ? '' : 'none';
+    });
+    if(day !== 'all'){
+      showToast('已筛选：' + btn.textContent + ' 的节目安排');
+    }
+  });
+
+  /* 回放类型筛选 */
+  var replayFilter = document.getElementById('replayFilter');
+  var replayCards = Array.prototype.slice.call(document.querySelectorAll('#replayGrid .replay-card'));
+  var replayEmpty = document.getElementById('replayEmpty');
+  replayFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    replayFilter.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var type = btn.getAttribute('data-type');
+    var visible = 0;
+    replayCards.forEach(function(c){
+      var match = (type === 'all' || c.getAttribute('data-type') === type);
+      c.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    replayEmpty.hidden = visible !== 0;
+    if(type !== 'all'){
+      showToast('已筛选：' + btn.textContent + '（' + visible + ' 条）');
+    }
+  });
+
+  /* 点赞 + 收藏状态切换 */
+  document.getElementById('replayGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? String(n + 1) : String(n - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在回放库中查看' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var ans = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(other){
+      if(other !== item){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      }
+    });
+    if(isOpen){
+      item.classList.remove('open');
+      ans.style.maxHeight = '';
+      q.setAttribute('aria-expanded','false');
+    } else {
+      item.classList.add('open');
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 进入直播间 / 复制链接 */
+  document.getElementById('enterBtn').addEventListener('click', function(){
+    showToast('正在为你连接龙门直播大咪直播间…');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('页面链接已复制，可分享给朋友'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
